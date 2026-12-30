@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #10101a;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 25px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #191927;
+        }
+
+        header h2 {
+            color: #8b7cff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #8b7cff;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .hero span {
+            color: #8b7cff;
+        }
+
+        .hero p {
+            color: #aaa;
+            max-width: 550px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #8b7cff;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        section {
+            padding: 70px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+            color: #8b7cff;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .skills span {
+            background: #242438;
+            padding: 12px 25px;
+            border-radius: 8px;
+        }
+
+        .project {
+            background: #191927;
+            padding: 30px;
+            border-radius: 12px;
+            max-width: 500px;
+            margin: 20px auto;
+        }
+
+        footer {
+            background: #191927;
+            padding: 25px;
+            text-align: center;
+            color: #aaa;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 8px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>MyWebsite</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+        </nav>
+    </header>
+
+    <div class="hero" id="home">
+        <h1>Hello, I'm <span>Siyam</span></h1>
+        <p>
+            Welcome to my personal website.
+            I'm learning programming and exploring
+            the world of web development.
+        </p>
+
+        <a href="#about" class="btn">Explore More</a>
+    </div>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I'm a beginner developer interested in
+            programming, technology, and creating
+            interesting projects.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Python</span>
+            <span>JavaScript</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project">
+            <h3>My First Website</h3>
+            <p>
+                A simple personal portfolio website
+                built using HTML and CSS.
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Siyam | Built with HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
